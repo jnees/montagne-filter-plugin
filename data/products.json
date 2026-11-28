@@ -759,9 +759,9 @@
     "name": "EAU GAIAC INSPIRED BY LE LABO GAIAC 10 TOKYO CITY",
     "url": "https://www.montagneparfums.com/fragrance/eau-gaiac",
     "price": 50.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-28T22:25:53Z",
+    "lastChange": "2026-11-28T23:25:52Z",
     "removed": false
   },
   "63a8a7868101d462b0bf0825": {
@@ -1254,9 +1254,9 @@
     "name": "AOUD MARACUJA INSPIRED BY MAISON CRIVELLI OUD MARACUJ\u00c1",
     "url": "https://www.montagneparfums.com/fragrance/aoud-maracuja-inspired-by-maison-crivelli-oud-maracuj",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-06T22:00:00Z",
+    "lastChange": "2026-11-28T23:25:52Z",
     "removed": false
   },
   "6748ad7c777d7b48efda9321": {
