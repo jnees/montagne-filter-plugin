@@ -444,9 +444,9 @@
     "name": "OUD VERDE INSPIRED BY FRAGRANCE DU BOIS OUD VERT INTENSE",
     "url": "https://www.montagneparfums.com/fragrance/oudverde",
     "price": 40.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-10-22T03:44:51Z",
+    "lastChange": "2026-11-29T18:28:55Z",
     "removed": false
   },
   "60727ca780622017382f71ba": {
@@ -939,9 +939,9 @@
     "name": "GEORGIA PEACH INSPIRED BY TOM FORD BITTER PEACH",
     "url": "https://www.montagneparfums.com/fragrance/georgia-peach",
     "price": 40.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-10-23T20:59:00Z",
+    "lastChange": "2026-11-29T18:28:55Z",
     "removed": false
   },
   "64cd5703825b0778a4f12888": {
