@@ -3,9 +3,9 @@
     "name": "PINEAPPLE ROYALE INSPIRED BY CREED AVENTUS",
     "url": "https://www.montagneparfums.com/fragrance/pineappleroyale",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-29T03:30:20Z",
+    "lastChange": "2026-11-30T05:30:05Z",
     "removed": false
   },
   "5c85ccab419202963220948f": {
@@ -201,9 +201,9 @@
     "name": "PINK ROSE INSPIRED BY PARFUMS DE MARLY DELINA",
     "url": "https://www.montagneparfums.com/fragrance/pinkrose",
     "price": 40.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-29T03:30:20Z",
+    "lastChange": "2026-11-30T05:30:05Z",
     "removed": false
   },
   "5e758c91435a8c5222e9e087": {
