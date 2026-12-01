@@ -921,9 +921,9 @@
     "name": "TIGRIS COLOGNE INSPIRED BY BVLGARI TYGAR",
     "url": "https://www.montagneparfums.com/fragrance/tigris-cologne",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-01T01:01:57Z",
+    "lastChange": "2026-12-01T05:34:22Z",
     "removed": false
   },
   "6495e9b304f9433aeef7cec1": {
