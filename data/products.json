@@ -822,9 +822,9 @@
     "name": "AFTERNOON DIVE INSPIRED BY LOUIS VUITTON AFTERNOON SWIM",
     "url": "https://www.montagneparfums.com/fragrance/afternoon-dive",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-02T18:38:51Z",
+    "lastChange": "2026-12-03T06:49:01Z",
     "removed": false
   },
   "641cae45c9f75278ace8831d": {
@@ -1569,9 +1569,9 @@
     "name": "OOLONG CHA INSPIRED BY NISHANE WULONG CHA",
     "url": "https://www.montagneparfums.com/fragrance/oolong-cha-inspired-by-nishane-wulong-cha",
     "price": 40.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-01T01:01:57Z",
+    "lastChange": "2026-12-03T06:49:01Z",
     "removed": false
   },
   "6ab6da2f44aea31d23e23b95": {
