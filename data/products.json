@@ -1569,9 +1569,9 @@
     "name": "OOLONG CHA INSPIRED BY NISHANE WULONG CHA",
     "url": "https://www.montagneparfums.com/fragrance/oolong-cha-inspired-by-nishane-wulong-cha",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-03T06:49:01Z",
+    "lastChange": "2026-12-03T17:32:07Z",
     "removed": false
   },
   "6ab6da2f44aea31d23e23b95": {
@@ -1641,9 +1641,9 @@
     "name": "GIN SPARKLE INSPIRED BY M. MICALLEF GnTONIC",
     "url": "https://www.montagneparfums.com/fragrance/gin-sparkle-inspired-by-m-micallef-gntonic",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-11-27T00:44:48Z",
-    "lastChange": "2026-12-03T15:34:33Z",
+    "lastChange": "2026-12-03T17:32:07Z",
     "removed": false
   }
 }
