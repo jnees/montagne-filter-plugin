@@ -21,18 +21,18 @@
     "name": "EAU SANTAL INSPIRED BY LE LABO SANTAL 33",
     "url": "https://www.montagneparfums.com/fragrance/eau-santal",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T21:55:00Z",
+    "lastChange": "2026-12-04T21:59:00Z",
     "removed": false
   },
   "5c85d00eee6eb059ac4c44fd": {
     "name": "LA CIEL DE NUIT INSPIRED BY DIOR SAUVAGE",
     "url": "https://www.montagneparfums.com/fragrance/la-ciel-de-nuit",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-02T22:31:08Z",
+    "lastChange": "2026-12-04T21:59:00Z",
     "removed": false
   },
   "5c85d6bfee6eb059ac4c86ed": {
@@ -48,9 +48,9 @@
     "name": "AMBRE MUSC INSPIRED BY YSL TUXEDO",
     "url": "https://www.montagneparfums.com/fragrance/ambremusc",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-28T17:26:21Z",
+    "lastChange": "2026-12-04T21:59:00Z",
     "removed": false
   },
   "5d156d08a50704000135ad06": {
@@ -93,9 +93,9 @@
     "name": "EAU DE MONTAGNE INSPIRED BY CREED SILVER MOUNTAIN WATER",
     "url": "https://www.montagneparfums.com/fragrance/eaudemontagne",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T05:27:57Z",
+    "lastChange": "2026-12-04T21:59:00Z",
     "removed": false
   },
   "5d85672fd4e8684cb86987df": {
@@ -147,9 +147,9 @@
     "name": "AZONTO INSPIRED BY BYREDO BAL D'AFRIQUE",
     "url": "https://www.montagneparfums.com/fragrance/azonto",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-01T04:36:07Z",
+    "lastChange": "2026-12-04T22:00:00Z",
     "removed": false
   },
   "5ddc994844621d14e348295c": {
@@ -192,18 +192,18 @@
     "name": "ARCTIC PALACE INSPIRED BY MEMO WINTER PALACE",
     "url": "https://www.montagneparfums.com/fragrance/arcticpalace",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T21:25:50Z",
+    "lastChange": "2026-12-04T22:00:00Z",
     "removed": false
   },
   "5e33d498e051ef5d56723831": {
     "name": "PINK ROSE INSPIRED BY PARFUMS DE MARLY DELINA",
     "url": "https://www.montagneparfums.com/fragrance/pinkrose",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-30T05:30:05Z",
+    "lastChange": "2026-12-04T22:00:00Z",
     "removed": false
   },
   "5e758c91435a8c5222e9e087": {
@@ -273,9 +273,9 @@
     "name": "EAU ROSE INSPIRED BY LE LABO ROSE 31",
     "url": "https://www.montagneparfums.com/fragrance/eau-rose",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T00:44:48Z",
+    "lastChange": "2026-12-04T22:00:00Z",
     "removed": false
   },
   "5f3cb70422dffe5139eb4577": {
@@ -372,9 +372,9 @@
     "name": "CANNOLI INSPIRED BY XERJOFF ITALICA",
     "url": "https://www.montagneparfums.com/fragrance/cannoli",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T19:25:41Z",
+    "lastChange": "2026-12-04T22:00:00Z",
     "removed": false
   },
   "5fbf2de23c6ccf69f3522236": {
@@ -408,9 +408,9 @@
     "name": "COGNAC D'ANGE INSPIRED BY KILIAN ANGEL'S SHARE",
     "url": "https://www.montagneparfums.com/fragrance/cognacangel",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-03T18:36:29Z",
+    "lastChange": "2026-12-04T22:00:00Z",
     "removed": false
   },
   "6016738ff444774bdfc7bc41": {
@@ -615,9 +615,9 @@
     "name": "LONDON INSPIRED BY WIDIAN LONDON",
     "url": "https://www.montagneparfums.com/fragrance/london",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-06T22:31:00Z",
+    "lastChange": "2026-12-04T22:00:00Z",
     "removed": false
   },
   "622bf342982dd659fb370050": {
@@ -633,9 +633,9 @@
     "name": "ANOTHER 14 INSPIRED BY LE LABO ANOTHER 13",
     "url": "https://www.montagneparfums.com/fragrance/another-14",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T22:43:00Z",
+    "lastChange": "2026-12-04T22:00:00Z",
     "removed": false
   },
   "626e1eee0aa83e2ddf652b81": {
@@ -660,18 +660,18 @@
     "name": "CITRUS WATER INSPIRED BY XERJOFF MEFISTO",
     "url": "https://www.montagneparfums.com/fragrance/citrus-water",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-29T00:47:29Z",
+    "lastChange": "2026-12-04T22:01:00Z",
     "removed": false
   },
   "636edcef5e4d981e96bc9b2d": {
     "name": "GALILEAN INSPIRED BY MARC ANTOINE BARROIS GANYMEDE EDP",
     "url": "https://www.montagneparfums.com/fragrance/galilean",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T00:44:48Z",
+    "lastChange": "2026-12-04T22:00:00Z",
     "removed": false
   },
   "636eddc4f75f4e3465719de4": {
@@ -759,9 +759,9 @@
     "name": "EAU GAIAC INSPIRED BY LE LABO GAIAC 10 TOKYO CITY",
     "url": "https://www.montagneparfums.com/fragrance/eau-gaiac",
     "price": 50.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-01T01:01:57Z",
+    "lastChange": "2026-12-04T22:01:00Z",
     "removed": false
   },
   "63a8a7868101d462b0bf0825": {
@@ -786,9 +786,9 @@
     "name": "APPLE COGNAC ON THE ROCKS INSPIRED BY KILIAN APPLE BRANDY ON THE ROCKS",
     "url": "https://www.montagneparfums.com/fragrance/apple-cognac-on-the-rocks",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T00:44:48Z",
+    "lastChange": "2026-12-04T22:01:00Z",
     "removed": false
   },
   "64026d9cc1b1641c8aba3e75": {
@@ -894,9 +894,9 @@
     "name": "BUKO INTENSE INSPIRED BY CREED VIRGIN ISLAND WATER",
     "url": "https://www.montagneparfums.com/fragrance/buko-intense",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-30T00:48:25Z",
+    "lastChange": "2026-12-04T22:01:00Z",
     "removed": false
   },
   "6465bae947363a27d17fa30e": {
@@ -1173,9 +1173,9 @@
     "name": "GENTLE SILVER INSPIRED BY MFK GENTLE FLUIDITY SILVER",
     "url": "https://www.montagneparfums.com/fragrance/gentle-silver-inspired-by-mfk-gentle-fluidity-silver",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T22:22:00Z",
+    "lastChange": "2026-12-04T22:01:00Z",
     "removed": false
   },
   "66c8bcdfc83048496717cde6": {
@@ -1191,9 +1191,9 @@
     "name": "MONKEY SPECIAL INSPIRED BY XERJOFF TONY IOMMI MONKEY SPECIAL",
     "url": "https://www.montagneparfums.com/fragrance/monkey-special-inspired-by-xerjoff-tony-iommi-monkey-special",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-28T06:33:38Z",
+    "lastChange": "2026-12-04T22:01:00Z",
     "removed": false
   },
   "66ede031eb9b4a259a128b89": {
@@ -1452,9 +1452,9 @@
     "name": "HERB GARDEN INSPIRED BY GUERLAIN HERBES TROUBLANTES",
     "url": "https://www.montagneparfums.com/fragrance/herb-garden-inspired-by-guerlain-herbes-troublantes",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T23:25:49Z",
+    "lastChange": "2026-12-04T22:01:00Z",
     "removed": false
   },
   "6927866044adae395c90e66f": {
@@ -1542,9 +1542,9 @@
     "name": "SALTED CITRUS (ORIGINAL CREATION)",
     "url": "https://www.montagneparfums.com/fragrance/salted-citrus-original-creation",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T04:29:19Z",
+    "lastChange": "2026-12-04T22:01:00Z",
     "removed": false
   },
   "6a63cdcd2863cf53bc47bc6c": {
