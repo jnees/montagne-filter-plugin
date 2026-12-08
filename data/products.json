@@ -759,9 +759,9 @@
     "name": "EAU GAIAC INSPIRED BY LE LABO GAIAC 10 TOKYO CITY",
     "url": "https://www.montagneparfums.com/fragrance/eau-gaiac",
     "price": 50.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-04T22:01:00Z",
+    "lastChange": "2026-12-08T05:27:28Z",
     "removed": false
   },
   "63a8a7868101d462b0bf0825": {
