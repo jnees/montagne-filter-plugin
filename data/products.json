@@ -768,9 +768,9 @@
     "name": "EAU MATCHA INSPIRED BY LE LABO THE MATCHA 26",
     "url": "https://www.montagneparfums.com/fragrance/eau-matcha",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-16T02:27:23Z",
+    "lastChange": "2026-12-16T14:26:58Z",
     "removed": false
   },
   "640268d8fade8f7413d7edaa": {
@@ -1452,9 +1452,9 @@
     "name": "HERB GARDEN INSPIRED BY GUERLAIN HERBES TROUBLANTES",
     "url": "https://www.montagneparfums.com/fragrance/herb-garden-inspired-by-guerlain-herbes-troublantes",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-16T11:25:56Z",
+    "lastChange": "2026-12-16T14:26:58Z",
     "removed": false
   },
   "6927866044adae395c90e66f": {
