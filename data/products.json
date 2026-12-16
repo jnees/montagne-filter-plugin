@@ -759,18 +759,18 @@
     "name": "EAU GAIAC INSPIRED BY LE LABO GAIAC 10 TOKYO CITY",
     "url": "https://www.montagneparfums.com/fragrance/eau-gaiac",
     "price": 50.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-16T01:25:52Z",
+    "lastChange": "2026-12-16T02:27:23Z",
     "removed": false
   },
   "63a8a7868101d462b0bf0825": {
     "name": "EAU MATCHA INSPIRED BY LE LABO THE MATCHA 26",
     "url": "https://www.montagneparfums.com/fragrance/eau-matcha",
     "price": 40.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-11T21:58:00Z",
+    "lastChange": "2026-12-16T02:27:23Z",
     "removed": false
   },
   "640268d8fade8f7413d7edaa": {
