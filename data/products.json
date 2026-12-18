@@ -3,9 +3,9 @@
     "name": "PINEAPPLE ROYALE INSPIRED BY CREED AVENTUS",
     "url": "https://www.montagneparfums.com/fragrance/pineappleroyale",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-15T20:31:13Z",
+    "lastChange": "2026-12-18T21:58:00Z",
     "removed": false
   },
   "5c85ccab419202963220948f": {
@@ -30,9 +30,9 @@
     "name": "LA CIEL DE NUIT INSPIRED BY DIOR SAUVAGE",
     "url": "https://www.montagneparfums.com/fragrance/la-ciel-de-nuit",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-13T16:30:26Z",
+    "lastChange": "2026-12-18T21:58:00Z",
     "removed": false
   },
   "5c85d6bfee6eb059ac4c86ed": {
@@ -93,27 +93,27 @@
     "name": "EAU DE MONTAGNE INSPIRED BY CREED SILVER MOUNTAIN WATER",
     "url": "https://www.montagneparfums.com/fragrance/eaudemontagne",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-11T02:35:38Z",
+    "lastChange": "2026-12-18T21:59:00Z",
     "removed": false
   },
   "5d85672fd4e8684cb86987df": {
     "name": "MALAY AKLAN INSPIRED BY CREED MILLESIME IMPERIAL",
     "url": "https://www.montagneparfums.com/fragrance/malayaklan",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-13T06:40:09Z",
+    "lastChange": "2026-12-18T21:59:00Z",
     "removed": false
   },
   "5d856a131d47f936912e17ff": {
     "name": "IRISH VERBENA INSPIRED BY CREED GREEN IRISH TWEED",
     "url": "https://www.montagneparfums.com/fragrance/irishverbena",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T21:55:00Z",
+    "lastChange": "2026-12-18T21:59:00Z",
     "removed": false
   },
   "5d856c2eddfd185309ae1965": {
@@ -129,9 +129,9 @@
     "name": "MAISON DU SOIR INSPIRED BY MAISON MARGIELA BY THE FIREPLACE",
     "url": "https://www.montagneparfums.com/fragrance/maisondusoir",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-16T03:27:14Z",
+    "lastChange": "2026-12-18T21:59:00Z",
     "removed": false
   },
   "5d9a8c17ce76032d73f21ee2": {
@@ -165,9 +165,9 @@
     "name": "MYSTIC OUD INSPIRED BY INITIO OUD FOR GREATNESS",
     "url": "https://www.montagneparfums.com/fragrance/mysticoud",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-16T01:25:52Z",
+    "lastChange": "2026-12-18T21:59:00Z",
     "removed": false
   },
   "5e006b0746c0db2bcd97cfe0": {
@@ -237,9 +237,9 @@
     "name": "PURE WHITE ROSE (MONTAGNE ORIGINAL)",
     "url": "https://www.montagneparfums.com/fragrance/pure-white-rose",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-04T18:30:37Z",
+    "lastChange": "2026-12-18T22:01:00Z",
     "removed": false
   },
   "5edeff1388a70e79f157eeee": {
@@ -273,9 +273,9 @@
     "name": "EAU ROSE INSPIRED BY LE LABO ROSE 31",
     "url": "https://www.montagneparfums.com/fragrance/eau-rose",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-14T06:55:14Z",
+    "lastChange": "2026-12-18T21:59:00Z",
     "removed": false
   },
   "5f3cb70422dffe5139eb4577": {
@@ -291,9 +291,9 @@
     "name": "ELYSIAN FRAICHE INSPIRED BY ROJA ELYSIUM PARFUM COLOGNE",
     "url": "https://www.montagneparfums.com/fragrance/elysian-fraiche",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-28T02:28:56Z",
+    "lastChange": "2026-12-18T21:59:00Z",
     "removed": false
   },
   "5f603190821fec5d32a1acc8": {
@@ -309,9 +309,9 @@
     "name": "ELYSIAN INTENSE INSPIRED BY ROJA ELYSIUM COLOGNE",
     "url": "https://www.montagneparfums.com/fragrance/elysianintense",
     "price": 50.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T02:29:47Z",
+    "lastChange": "2026-12-18T21:59:00Z",
     "removed": false
   },
   "5f8221e6f8608f513c67cd61": {
@@ -354,9 +354,9 @@
     "name": "SPIRIT OF PEACE INSPIRED BY BOND NO.9 ESSENCE OF PEACE",
     "url": "https://www.montagneparfums.com/fragrance/spirit-of-peace",
     "price": 40.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-18T14:26:08Z",
+    "lastChange": "2026-12-18T22:00:00Z",
     "removed": false
   },
   "5fbf28fff3de5e49b5572b8d": {
@@ -615,9 +615,9 @@
     "name": "LONDON INSPIRED BY WIDIAN LONDON",
     "url": "https://www.montagneparfums.com/fragrance/london",
     "price": 40.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-04T22:00:00Z",
+    "lastChange": "2026-12-18T22:40:00Z",
     "removed": false
   },
   "622bf342982dd659fb370050": {
@@ -885,9 +885,9 @@
     "name": "CARNAL GRAY EXTRAIT INSPIRED BY BDK PARFUMS GRIS CHARNEL EXTRAIT",
     "url": "https://www.montagneparfums.com/fragrance/carnal-gray-extrait",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T00:44:48Z",
+    "lastChange": "2026-12-18T22:00:00Z",
     "removed": false
   },
   "6465ba1b5a521e20c0af66a8": {
@@ -1020,18 +1020,18 @@
     "name": "GINGHAM GREEN INSPIRED BY PARFUMS DE MARLY GREENLEY",
     "url": "https://www.montagneparfums.com/fragrance/gingham-green-inspired-by-pdm-greenley",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T04:29:19Z",
+    "lastChange": "2026-12-18T22:00:00Z",
     "removed": false
   },
   "653c19f73bfeb273503b2bf0": {
     "name": "OMBRE NOIR INSPIRED BY LOUIS VUITTON OMBRE NOMADE",
     "url": "https://www.montagneparfums.com/fragrance/ombre-noir",
     "price": 60.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-13T19:26:46Z",
+    "lastChange": "2026-12-18T22:00:00Z",
     "removed": false
   },
   "655f8d28337af458e132ffaf": {
@@ -1146,9 +1146,9 @@
     "name": "BLEU TALISMAN INSPIRED BY EX NIHILO BLUE TALISMAN",
     "url": "https://www.montagneparfums.com/fragrance/u5r9io7pjobrurk43byiz5eojzswz0",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-04T18:30:37Z",
+    "lastChange": "2026-12-18T22:00:00Z",
     "removed": false
   },
   "667f11a8d3d8b7626fc3e6d6": {
@@ -1254,9 +1254,9 @@
     "name": "AOUD MARACUJA INSPIRED BY MAISON CRIVELLI OUD MARACUJ\u00c1",
     "url": "https://www.montagneparfums.com/fragrance/aoud-maracuja-inspired-by-maison-crivelli-oud-maracuj",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-28T23:25:52Z",
+    "lastChange": "2026-12-18T22:00:00Z",
     "removed": false
   },
   "6748ad7c777d7b48efda9321": {
@@ -1290,9 +1290,9 @@
     "name": "LUVRS INSPIRED BY LOUIS VUITTON LOVERS",
     "url": "https://www.montagneparfums.com/fragrance/luvrs-inspired-by-louis-vuitton-lovers",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-30T16:28:58Z",
+    "lastChange": "2026-12-18T22:00:00Z",
     "removed": false
   },
   "6748b701b9528f56d3e2bfe5": {
@@ -1326,9 +1326,9 @@
     "name": "EDEN INSPIRED BY INITIO REHAB",
     "url": "https://www.montagneparfums.com/fragrance/eden-inspired-by-initio-rehab",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T00:44:48Z",
+    "lastChange": "2026-12-18T22:01:00Z",
     "removed": false
   },
   "67d497e8b8f32226f0bc78bd": {
@@ -1371,9 +1371,9 @@
     "name": "VICTORY OF BACCHUS INSPIRED BY ARGOS TRIUMPH OF BACCHUS",
     "url": "https://www.montagneparfums.com/fragrance/victory-of-bacchus-inspired-by-argos-triumph-of-bacchus",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-30T16:28:58Z",
+    "lastChange": "2026-12-18T22:01:00Z",
     "removed": false
   },
   "687aa8ffe7d6026c60dfed4a": {
@@ -1560,9 +1560,9 @@
     "name": "MOJAVE SPIRIT ABSOLU INSPIRED BY BYREDO MOJAVE GHOST ABSOLU",
     "url": "https://www.montagneparfums.com/fragrance/mojave-spirit-absolu-inspired-by-byredo-mojave-ghost-absolu",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-11-27T22:43:00Z",
+    "lastChange": "2026-12-18T22:01:00Z",
     "removed": false
   },
   "6a63cfcccc64063e799e9d7c": {
