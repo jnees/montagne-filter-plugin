@@ -759,9 +759,9 @@
     "name": "EAU GAIAC INSPIRED BY LE LABO GAIAC 10 TOKYO CITY",
     "url": "https://www.montagneparfums.com/fragrance/eau-gaiac",
     "price": 50.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-30T19:25:49Z",
+    "lastChange": "2026-12-30T20:26:07Z",
     "removed": false
   },
   "63a8a7868101d462b0bf0825": {
@@ -1488,9 +1488,9 @@
     "name": "IVORY CROWN INSPIRED BY MIND GAMES QUEENING",
     "url": "https://www.montagneparfums.com/fragrance/ivory-crown-inspired-by-mind-games-queening",
     "price": 40.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-30T16:26:17Z",
+    "lastChange": "2026-12-30T20:26:07Z",
     "removed": false
   },
   "69d94f5f6892561c57b780af": {
