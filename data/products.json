@@ -966,9 +966,9 @@
     "name": "PERCEVAL INSPIRED BY PARFUMS DE MARLY PERCIVAL",
     "url": "https://www.montagneparfums.com/fragrance/perceval-inspired-by-parfums-de-marly-percival",
     "price": 40.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2027-01-01T22:01:00Z",
+    "lastChange": "2027-01-02T00:39:58Z",
     "removed": false
   },
   "6520514daeccc37e9b2137e1": {
@@ -993,9 +993,9 @@
     "name": "IMAGE 45 INSPIRED BY AMOUAGE REFLECTION 45 MAN",
     "url": "https://www.montagneparfums.com/fragrance/image-45-inspired-by-amouage-reflection-45",
     "price": 50.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-31T23:25:56Z",
+    "lastChange": "2027-01-02T00:39:58Z",
     "removed": false
   },
   "65208b09f1c1e55ebd113c2c": {
@@ -1326,9 +1326,9 @@
     "name": "EDEN INSPIRED BY INITIO REHAB",
     "url": "https://www.montagneparfums.com/fragrance/eden-inspired-by-initio-rehab",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-18T22:01:00Z",
+    "lastChange": "2027-01-02T00:39:58Z",
     "removed": false
   },
   "67d497e8b8f32226f0bc78bd": {
@@ -1398,9 +1398,9 @@
     "name": "DREAM CATCHER INSPIRED BY LOUIS VUITTON ATTRAPE-R\u00caVES",
     "url": "https://www.montagneparfums.com/fragrance/dream-catcher-inspired-by-louis-vuitton-attrape-rves",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2027-01-01T22:02:00Z",
+    "lastChange": "2027-01-02T00:39:58Z",
     "removed": false
   },
   "6896579c2352f55305f7ea4a": {
@@ -1452,9 +1452,9 @@
     "name": "HERB GARDEN INSPIRED BY GUERLAIN HERBES TROUBLANTES",
     "url": "https://www.montagneparfums.com/fragrance/herb-garden-inspired-by-guerlain-herbes-troublantes",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2027-01-01T16:26:09Z",
+    "lastChange": "2027-01-02T00:39:58Z",
     "removed": false
   },
   "6927866044adae395c90e66f": {
@@ -1578,9 +1578,9 @@
     "name": "SPEED DEMONS INSPIRED BY EX NIHILO SPEED LEGENDS",
     "url": "https://www.montagneparfums.com/fragrance/speed-demons-inspired-by-ex-nihilo-speed-legends",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2027-01-01T22:02:00Z",
+    "lastChange": "2027-01-02T00:39:58Z",
     "removed": false
   },
   "6ab6db502efa7c342b31c826": {
@@ -1596,9 +1596,9 @@
     "name": "VETIVER RUSH INSPIRED BY CREED WILD VETIVER",
     "url": "https://www.montagneparfums.com/fragrance/vetiver-rush-inspired-by-creed-wild-vetiver",
     "price": 45.0,
-    "soldOut": true,
+    "soldOut": false,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2027-01-01T23:26:07Z",
+    "lastChange": "2027-01-02T00:39:58Z",
     "removed": false
   },
   "6b08c004fb01400e4e757458": {
