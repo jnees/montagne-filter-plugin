@@ -273,9 +273,9 @@
     "name": "EAU ROSE INSPIRED BY LE LABO ROSE 31",
     "url": "https://www.montagneparfums.com/fragrance/eau-rose",
     "price": 40.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-12-18T21:59:00Z",
+    "lastChange": "2027-01-02T03:28:57Z",
     "removed": false
   },
   "5f3cb70422dffe5139eb4577": {
@@ -435,9 +435,9 @@
     "name": "ORANGE OUD INSPIRED BY FRAGRANCE DU BOIS ORANGE INTENSE",
     "url": "https://www.montagneparfums.com/fragrance/orange-oud",
     "price": 40.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2026-10-23T20:59:00Z",
+    "lastChange": "2027-01-02T03:28:57Z",
     "removed": false
   },
   "60727bcfa0665b10b45419d5": {
@@ -1551,9 +1551,9 @@
     "name": "AZONTO ABSOLU INSPIRED BY BYREDO BAL D'AFRIQUE ABSOLU",
     "url": "https://www.montagneparfums.com/fragrance/azonto-absolu-inspired-by-byredo-bal-dafrique-absolu",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2027-01-01T22:00:00Z",
+    "lastChange": "2027-01-02T03:28:57Z",
     "removed": false
   },
   "6a63cf0bee0be1675472f544": {
@@ -1596,9 +1596,9 @@
     "name": "VETIVER RUSH INSPIRED BY CREED WILD VETIVER",
     "url": "https://www.montagneparfums.com/fragrance/vetiver-rush-inspired-by-creed-wild-vetiver",
     "price": 45.0,
-    "soldOut": false,
+    "soldOut": true,
     "firstSeen": "2026-10-22T03:44:51Z",
-    "lastChange": "2027-01-02T00:39:58Z",
+    "lastChange": "2027-01-02T03:28:57Z",
     "removed": false
   },
   "6b08c004fb01400e4e757458": {
